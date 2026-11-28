@@ -1,24 +1,24 @@
 {
-  "date": "2026-11-29",
-  "title": "Daily English Briefing · 2026-11-29",
-  "audio": "generated/2026-11-29.mp3",
-  "srt": "generated/2026-11-29.srt",
-  "text": "generated/2026-11-29.txt",
+  "date": "2026-11-30",
+  "title": "Daily English Briefing · 2026-11-30",
+  "audio": "generated/2026-11-30.mp3",
+  "srt": "generated/2026-11-30.srt",
+  "text": "generated/2026-11-30.txt",
   "sources": [
     {
-      "title": "Images from Earth's asteroid defence test reveal new crater",
-      "url": "https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
-      "hash": "06273071c57f93da"
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "hash": "be2c443500828219"
     },
     {
-      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
-      "hash": "8a8ed4f7152f9c4d"
+      "title": "Viaduct gardens vision on show as group gets access",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&at_campaign=rss",
+      "hash": "47a8376f996ade0e"
     },
     {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "hash": "fb0fcc10d9717ade"
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "hash": "642b2bdae63cf033"
     }
   ]
 }
