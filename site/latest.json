@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-01",
-  "title": "Daily English Briefing · 2026-12-01",
-  "audio": "generated/2026-12-01.mp3",
-  "srt": "generated/2026-12-01.srt",
-  "text": "generated/2026-12-01.txt",
+  "date": "2026-12-02",
+  "title": "Daily English Briefing · 2026-12-02",
+  "audio": "generated/2026-12-02.mp3",
+  "srt": "generated/2026-12-02.srt",
+  "text": "generated/2026-12-02.txt",
   "sources": [
     {
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "hash": "b717ef3276995561"
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "hash": "9d1ac58917f65f9f"
     },
     {
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "hash": "e7ff16e7a57b34a8"
+      "title": "Nature chiefs to 'remove barriers' for jobseekers",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
+      "hash": "810e46ba60f11927"
     },
     {
-      "title": "EA adds AI-generated John Motson to FC 27 video game",
-      "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "hash": "adfddd34dcceca89"
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "hash": "14b1f9431b7491a6"
     }
   ]
 }
