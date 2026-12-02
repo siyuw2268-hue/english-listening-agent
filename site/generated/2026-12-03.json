@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "title": "Daily English Briefing · 2026-12-03",
+  "audio": "generated/2026-12-03.mp3",
+  "srt": "generated/2026-12-03.srt",
+  "text": "generated/2026-12-03.txt",
+  "sources": [
+    {
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "hash": "0ff8bfa31320d81d"
+    },
+    {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "hash": "87b1cc1083fa6c79"
+    },
+    {
+      "title": "Universal Credit back online six days after cyber attack hit DWP",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "hash": "6598d12bfd4ae322"
+    }
+  ]
+}

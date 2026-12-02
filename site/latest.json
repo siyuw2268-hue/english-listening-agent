@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-02",
-  "title": "Daily English Briefing · 2026-12-02",
-  "audio": "generated/2026-12-02.mp3",
-  "srt": "generated/2026-12-02.srt",
-  "text": "generated/2026-12-02.txt",
+  "date": "2026-12-03",
+  "title": "Daily English Briefing · 2026-12-03",
+  "audio": "generated/2026-12-03.mp3",
+  "srt": "generated/2026-12-03.srt",
+  "text": "generated/2026-12-03.txt",
   "sources": [
     {
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "title": "How Nvidia became a money-making machine worth trillions",
       "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "hash": "9d1ac58917f65f9f"
+      "hash": "0ff8bfa31320d81d"
     },
     {
-      "title": "Nature chiefs to 'remove barriers' for jobseekers",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gn0y44gqqo?at_medium=RSS&at_campaign=rss",
-      "hash": "810e46ba60f11927"
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "hash": "87b1cc1083fa6c79"
     },
     {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "hash": "14b1f9431b7491a6"
+      "title": "Universal Credit back online six days after cyber attack hit DWP",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "hash": "6598d12bfd4ae322"
     }
   ]
 }
