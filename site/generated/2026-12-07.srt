@@ -1,0 +1,52 @@
+1
+00:00:00,100 --> 00:00:03,785
+Welcome to your daily English listening briefing.
+
+2
+00:00:03,735 --> 00:00:06,058
+Here are today’s stories.
+
+3
+00:00:06,058 --> 00:00:08,058
+Story number 1.
+
+4
+00:00:08,058 --> 00:00:14,058
+OpenAI and Anthropic say their discovery prompted US encryption warning.
+
+5
+00:00:14,058 --> 00:00:22,411
+The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.
+
+6
+00:00:22,411 --> 00:00:24,426
+Story number 2.
+
+7
+00:00:24,426 --> 00:00:30,861
+Keep AI under human control or risk extinction, Anthropic investor warns.
+
+8
+00:00:30,861 --> 00:00:41,176
+Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
+
+9
+00:00:41,176 --> 00:00:43,279
+Story number 3.
+
+10
+00:00:43,279 --> 00:00:48,294
+Anthropic investor warns of 'human extinction' threat from AI.
+
+11
+00:00:48,294 --> 00:00:59,970
+Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.
+
+12
+00:00:59,970 --> 00:01:03,911
+That concludes today’s English listening briefing.
+
+13
+00:01:03,911 --> 00:01:05,882
+Thank you for listening.
+

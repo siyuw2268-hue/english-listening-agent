@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-06",
-  "title": "Daily English Briefing · 2026-12-06",
-  "audio": "generated/2026-12-06.mp3",
-  "srt": "generated/2026-12-06.srt",
-  "text": "generated/2026-12-06.txt",
+  "date": "2026-12-07",
+  "title": "Daily English Briefing · 2026-12-07",
+  "audio": "generated/2026-12-07.mp3",
+  "srt": "generated/2026-12-07.srt",
+  "text": "generated/2026-12-07.txt",
   "sources": [
     {
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "hash": "696e5682d769adc9"
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "hash": "fb938f1bd472c670"
     },
     {
-      "title": "How is El Niño impacting global weather?",
-      "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-      "hash": "402825a9633728b8"
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "hash": "dfc29450f0148c7d"
     },
     {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "hash": "bca4400137233d6a"
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "hash": "a8a93213a32a5d4f"
     }
   ]
 }
