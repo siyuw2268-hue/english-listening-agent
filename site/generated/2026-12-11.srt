@@ -1,0 +1,56 @@
+1
+00:00:00,100 --> 00:00:03,785
+Welcome to your daily English listening briefing.
+
+2
+00:00:03,735 --> 00:00:06,044
+Here are today’s stories.
+
+3
+00:00:06,044 --> 00:00:08,044
+Story number 1.
+
+4
+00:00:08,044 --> 00:00:13,838
+Businesses told to patch systems over vulnerability in Microsoft software.
+
+5
+00:00:13,838 --> 00:00:21,249
+The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.
+
+6
+00:00:21,249 --> 00:00:23,264
+Story number 2.
+
+7
+00:00:23,264 --> 00:00:29,978
+2027 'virtually certain' to be world's hottest on record, says Met Office.
+
+8
+00:00:29,978 --> 00:00:40,911
+The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
+
+9
+00:00:40,911 --> 00:00:43,014
+Story number 3.
+
+10
+00:00:43,014 --> 00:00:48,823
+Why this super El Niño is raising new questions about our changing climate.
+
+11
+00:00:48,823 --> 00:00:52,588
+A whopper, a monster, and on steroids.
+
+12
+00:00:52,588 --> 00:00:57,304
+But is human-caused climate change making El Niño stronger.
+
+13
+00:00:57,304 --> 00:01:01,220
+That concludes today’s English listening briefing.
+
+14
+00:01:01,220 --> 00:01:03,191
+Thank you for listening.
+

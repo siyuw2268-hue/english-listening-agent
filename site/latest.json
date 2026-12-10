@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-10",
-  "title": "Daily English Briefing · 2026-12-10",
-  "audio": "generated/2026-12-10.mp3",
-  "srt": "generated/2026-12-10.srt",
-  "text": "generated/2026-12-10.txt",
+  "date": "2026-12-11",
+  "title": "Daily English Briefing · 2026-12-11",
+  "audio": "generated/2026-12-11.mp3",
+  "srt": "generated/2026-12-11.srt",
+  "text": "generated/2026-12-11.txt",
   "sources": [
     {
-      "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-      "hash": "e97087a5f285c3a7"
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "hash": "f5dd3dd824ea24c5"
     },
     {
-      "title": "A resurgence for the soap that grows on trees",
-      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "hash": "a3dc50ca644632e3"
+      "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+      "hash": "f59e2dd2453fce46"
     },
     {
-      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-      "hash": "7119804e1a0cf4ba"
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "hash": "844083d3d4de61aa"
     }
   ]
 }
