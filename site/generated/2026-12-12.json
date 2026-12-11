@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-12",
+  "title": "Daily English Briefing · 2026-12-12",
+  "audio": "generated/2026-12-12.mp3",
+  "srt": "generated/2026-12-12.srt",
+  "text": "generated/2026-12-12.txt",
+  "sources": [
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "hash": "5e5799676e340f63"
+    },
+    {
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "hash": "843fea1cbbde7d43"
+    },
+    {
+      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+      "hash": "632d0fbe3541d876"
+    }
+  ]
+}
