@@ -1,0 +1,56 @@
+1
+00:00:00,100 --> 00:00:03,785
+Welcome to your daily English listening briefing.
+
+2
+00:00:03,735 --> 00:00:06,058
+Here are today’s stories.
+
+3
+00:00:06,058 --> 00:00:08,058
+Story number 1.
+
+4
+00:00:08,058 --> 00:00:14,941
+Ryanair and Jet2 hit by data breach on 575,000 passengers.
+
+5
+00:00:14,941 --> 00:00:26,529
+Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted.
+
+6
+00:00:26,529 --> 00:00:28,529
+Story number 2.
+
+7
+00:00:28,529 --> 00:00:33,081
+Jensen Huang was unsure if he had security clearance.
+
+8
+00:00:33,081 --> 00:00:35,029
+How is that possible.
+
+9
+00:00:35,029 --> 00:00:43,676
+The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.
+
+10
+00:00:43,676 --> 00:00:45,779
+Story number 3.
+
+11
+00:00:45,779 --> 00:00:52,602
+Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems.
+
+12
+00:00:52,602 --> 00:01:00,382
+Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.
+
+13
+00:01:00,382 --> 00:01:04,323
+That concludes today’s English listening briefing.
+
+14
+00:01:04,323 --> 00:01:06,294
+Thank you for listening.
+
