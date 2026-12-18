@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-19",
-  "title": "Daily English Briefing · 2026-12-19",
-  "audio": "generated/2026-12-19.mp3",
-  "srt": "generated/2026-12-19.srt",
-  "text": "generated/2026-12-19.txt",
+  "date": "2026-12-20",
+  "title": "Daily English Briefing · 2026-12-20",
+  "audio": "generated/2026-12-20.mp3",
+  "srt": "generated/2026-12-20.srt",
+  "text": "generated/2026-12-20.txt",
   "sources": [
     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "hash": "8bb8581e43a9d4e7"
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "hash": "1341133195598c16"
     },
     {
-      "title": "Galaxy discovery casts light on how stars form",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-      "hash": "f173e36da17cf23b"
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "hash": "889351e7ed0d4ed4"
     },
     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "hash": "8bb8581e43a9d4e7"
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "hash": "099943b34a732915"
     }
   ]
 }
