@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-21",
+  "title": "Daily English Briefing · 2026-12-21",
+  "audio": "generated/2026-12-21.mp3",
+  "srt": "generated/2026-12-21.srt",
+  "text": "generated/2026-12-21.txt",
+  "sources": [
+    {
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "hash": "d35014216ed772fa"
+    },
+    {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "hash": "147179f25bc8a7d9"
+    },
+    {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "hash": "3d82670eec9556c1"
+    }
+  ]
+}
