@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-23",
+  "title": "Daily English Briefing · 2026-12-23",
+  "audio": "generated/2026-12-23.mp3",
+  "srt": "generated/2026-12-23.srt",
+  "text": "generated/2026-12-23.txt",
+  "sources": [
+    {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "hash": "c846c90fff438998"
+    },
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "hash": "02801f9685855e98"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "hash": "9cff565423edd22c"
+    }
+  ]
+}
