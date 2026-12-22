@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "title": "Daily English Briefing · 2026-12-24",
+  "audio": "generated/2026-12-24.mp3",
+  "srt": "generated/2026-12-24.srt",
+  "text": "generated/2026-12-24.txt",
+  "sources": [
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "hash": "cac34c44e2c7a329"
+    },
+    {
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "hash": "78e105c6d9379151"
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "hash": "cac34c44e2c7a329"
+    }
+  ]
+}
