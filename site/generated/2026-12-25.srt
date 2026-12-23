@@ -1,0 +1,52 @@
+1
+00:00:00,100 --> 00:00:04,182
+Welcome to your daily English listening briefing.
+
+2
+00:00:04,132 --> 00:00:06,852
+Here are today’s stories.
+
+3
+00:00:06,852 --> 00:00:09,424
+Story number 1.
+
+4
+00:00:09,424 --> 00:00:16,250
+Anthropic's internal AI agents could cheat safety controls, report says.
+
+5
+00:00:16,250 --> 00:00:27,279
+Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
+
+6
+00:00:27,279 --> 00:00:29,838
+Story number 2.
+
+7
+00:00:29,838 --> 00:00:35,191
+SpaceX completes first full recovery of Starship rocket.
+
+8
+00:00:35,191 --> 00:00:44,161
+The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+
+9
+00:00:44,161 --> 00:00:46,791
+Story number 3.
+
+10
+00:00:46,791 --> 00:00:52,132
+SpaceX completes first full recovery of Starship rocket.
+
+11
+00:00:52,132 --> 00:01:01,102
+The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+
+12
+00:01:01,102 --> 00:01:05,235
+That concludes today’s English listening briefing.
+
+13
+00:01:05,235 --> 00:01:07,705
+Thank you for listening.
+
