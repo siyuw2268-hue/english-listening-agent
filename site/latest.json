@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-29",
-  "title": "Daily English Briefing · 2026-12-29",
-  "audio": "generated/2026-12-29.mp3",
-  "srt": "generated/2026-12-29.srt",
-  "text": "generated/2026-12-29.txt",
+  "date": "2026-12-30",
+  "title": "Daily English Briefing · 2026-12-30",
+  "audio": "generated/2026-12-30.mp3",
+  "srt": "generated/2026-12-30.srt",
+  "text": "generated/2026-12-30.txt",
   "sources": [
     {
-      "title": "New Manx scheme could pay landowners to help nature",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
-      "hash": "a3367d96005c3fde"
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+      "hash": "e61d4119f5840f12"
     },
     {
-      "title": "Rise in rare bird sightings part of climate change",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
-      "hash": "8aad10a0ec5d51a2"
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "hash": "e61d4119f5840f12"
     },
     {
-      "title": "Why TV prices are beating inflation",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "hash": "f09943a2f10b8820"
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "hash": "509a5da3b3b32680"
     }
   ]
 }
