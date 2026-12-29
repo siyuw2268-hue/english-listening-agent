@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "title": "Daily English Briefing · 2026-12-31",
+  "audio": "generated/2026-12-31.mp3",
+  "srt": "generated/2026-12-31.srt",
+  "text": "generated/2026-12-31.txt",
+  "sources": [
+    {
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "hash": "cad15c1b53a0f6a5"
+    },
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "hash": "ad8a76a46accce70"
+    },
+    {
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "hash": "9b66b54ab42362ec"
+    }
+  ]
+}
