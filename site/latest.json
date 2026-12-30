@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-31",
-  "title": "Daily English Briefing · 2026-12-31",
-  "audio": "generated/2026-12-31.mp3",
-  "srt": "generated/2026-12-31.srt",
-  "text": "generated/2026-12-31.txt",
+  "date": "2027-01-01",
+  "title": "Daily English Briefing · 2027-01-01",
+  "audio": "generated/2027-01-01.mp3",
+  "srt": "generated/2027-01-01.srt",
+  "text": "generated/2027-01-01.txt",
   "sources": [
     {
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "hash": "cad15c1b53a0f6a5"
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "hash": "7da7399eca7bc6ca"
     },
     {
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "hash": "ad8a76a46accce70"
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "hash": "7da7399eca7bc6ca"
     },
     {
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "hash": "9b66b54ab42362ec"
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "hash": "9debf2c5e116f562"
     }
   ]
 }
