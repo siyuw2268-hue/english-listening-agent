@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-03",
+  "title": "Daily English Briefing · 2027-01-03",
+  "audio": "generated/2027-01-03.mp3",
+  "srt": "generated/2027-01-03.srt",
+  "text": "generated/2027-01-03.txt",
+  "sources": [
+    {
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "hash": "de4f97dd9be2a570"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "hash": "c805fc4ffc988ac4"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "hash": "17ee2b107e5d6828"
+    }
+  ]
+}

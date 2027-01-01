@@ -1,24 +1,24 @@
 {
-  "date": "2027-01-02",
-  "title": "Daily English Briefing · 2027-01-02",
-  "audio": "generated/2027-01-02.mp3",
-  "srt": "generated/2027-01-02.srt",
-  "text": "generated/2027-01-02.txt",
+  "date": "2027-01-03",
+  "title": "Daily English Briefing · 2027-01-03",
+  "audio": "generated/2027-01-03.mp3",
+  "srt": "generated/2027-01-03.srt",
+  "text": "generated/2027-01-03.txt",
   "sources": [
     {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "hash": "4f3083a4999fc9c9"
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "hash": "de4f97dd9be2a570"
     },
     {
-      "title": "Astronaut wants to inspire more girls into space",
-      "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-      "hash": "02eeb08448a5fe36"
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "hash": "c805fc4ffc988ac4"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "hash": "aa3cc186aaf55bb5"
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "hash": "17ee2b107e5d6828"
     }
   ]
 }
